@@ -1,0 +1,6 @@
+{
+  "name": "Tesla TMAP Navigation",
+  "description": "A high-fidelity TMAP navigation interface optimized for Tesla displays, featuring real-time guidance and drive score integration.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
